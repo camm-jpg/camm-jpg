@@ -20,7 +20,7 @@ i'm looking for a summer 2027 internship (june to august) in product data / quan
 
 **[would you trust your watch?](https://github.com/camm-jpg/apple-watch-health-data-trust)** ⌚
 
-people do not just use health data. they decide whether to trust it, share it, or turn it off. i read 124 reddit posts and comments about apple watch health data and grouped them into themes. one number lies, a whole week doesn't. people worried the watch is listening. and sharing was fine, as long as they choose who gets it. group msc project, my part was the reddit analysis and a python check on the themes. the method repeats after every os update or new feature, so themes can be compared over time instead of described once.
+i built a dataset of 124 reddit posts and comments to find out when people trust apple watch health data, when they share it, and when they turn it off. people trusted patterns more than single readings, worried the watch was listening, and would share with a doctor but not an insurer. i coded every post myself, visualised how the concerns overlap, and tested my themes against a python clustering model. adapted from a group msc project, but this dataset, analysis, and visualisation are mine.
 
 **[e-commerce choice architecture](https://github.com/camm-jpg/ecommerce-choice-architecture)** 🐚
 
@@ -32,7 +32,7 @@ does a label change who you trust in a feed? group ux research experiment in pro
 
 **appalachia, visual analytics** 🏔️
 
-in progress, individual msc project. 423 counties, distress and funding. no link yet, it goes up after submission in january.
+in progress, individual msc project. which appalachian counties are struggling, and whether funding actually reaches them. no link yet, it goes up after submission in january.
 
 ---
 
