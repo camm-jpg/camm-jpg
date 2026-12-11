@@ -22,9 +22,7 @@ i'm looking for a summer 2027 internship (june to august) in product data / quan
 
 **how people read "made with ai" labels** 🌊
 does a label change who you trust in a feed?
-this is a group ux research experiment i'm in the middle of right now. each author posts twice, once with the label and once without, so we can see if the label itself is doing anything. organisational accounts vs individual accounts, both unfamiliar, so it's not just "oh i know that brand."
-my part is the data analysis + experimental design side. no findings yet, we're still running it, i'll write it up properly when it's done.
-
+this is a group ux research experiment i'm in the middle of right now. each author posts twice, once with the label and once without, so we can see if the label itself is doing anything.
 **[e-commerce choice architecture](https://github.com/camm-jpg/ecommerce-choice-architecture)** 🐚
 how does choice change what people actually do?
 i looked at 1.7m e-commerce sessions in sql and split people by intent. turns out choice overload isn't universal. it mostly hits low-intent browsers. high-intent people just buy the thing anyway.
