@@ -25,11 +25,11 @@ does a label change who you trust in a feed?
 this is a group ux research experiment i'm in the middle of right now. each author posts twice, once with the label and once without, so we can see if the label itself is doing anything. organisational accounts vs individual accounts, both unfamiliar, so it's not just "oh i know that brand."
 my part is the data analysis + experimental design side. no findings yet, we're still running it, i'll write it up properly when it's done.
 
-**[e-commerce choice architecture](https://github.com/camm-jpg/ecommerce-persona-dashboard)** 🐚
+**[e-commerce choice architecture](https://github.com/camm-jpg/ecommerce-choice-architecture)** 🐚
 how does choice change what people actually do?
 i looked at 1.7m e-commerce sessions in sql and split people by intent. turns out choice overload isn't universal. it mostly hits low-intent browsers. high-intent people just buy the thing anyway.
 so my takeaway was: don't give everyone less choice. design for intent.
-[go look at the dashboard repo →](https://github.com/camm-jpg/ecommerce-persona-dashboard)
+[go look at the dashboard repo →](https://github.com/camm-jpg/ecommerce-choice-architecture)
 
 ---
 
