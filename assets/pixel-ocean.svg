@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" shape-rendering="crispEdges" role="img" aria-label="pixel ocean at sunset, hi i'm cameron">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" shape-rendering="crispEdges" role="img" aria-label="pixel ocean at sunset, hi im cameron">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#7dd3fc"/>
@@ -66,5 +66,5 @@
   </g>
   <!-- text -->
   <text x="64" y="128" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="58" font-weight="700" fill="#083344">hi, i&apos;m cameron</text>
-  <text x="66" y="168" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="24" fill="#155e75">i notice who gets left out 🌊</text>
+  <text x="66" y="168" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="24" fill="#155e75">ux, data, art, and a lot of ocean</text>
 </svg>
