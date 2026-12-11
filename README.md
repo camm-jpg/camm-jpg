@@ -4,13 +4,11 @@
 
 </div>
 
-hi, i'm cameron :)
-
-i'm doing an msc in ux engineering in london right now, and before that i spent two years untangling tax data for work. like, a lot of messy spreadsheets, a lot of "wait, why doesn't this match?", and teaching myself sql because doing it by hand was driving me insane.
+i'm doing an MS in ux engineering in london right now, and before that i spent two years untangling tax data for work. like, a lot of messy spreadsheets, a lot of "wait, why doesn't this match?", and teaching myself sql because doing it by hand was driving me insane.
 
 i love art. i did oil painting in undergrad (psychology + fine arts, which is a weird combo but it's very me) and i still think like a painter first. i love bringing that into research and design. color, composition, what your eye goes to first, who you notice and who you completely miss.
 
-i also love the ocean. and sharks. a lot. if there's a way to make data feel a little more alive and beachy and human, i'm probably going to try it.
+i also love the ocean. and sharks. a lot. if there's a way to make data feel a little more alive and human, i'm probably going to try it.
 
 i'm usually thinking about where people get stuck. like, the moment someone can't figure out a system and just quietly gives up. i want to know why that happens, and who it happens to most.
 
