@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/pixel-ocean.svg" width="100%" alt="pixel ocean at sunset, hi i'm cameron" />
+<img src="assets/pixel-ocean.svg" width="100%" alt="pixel ocean at sunset, hi i'm cameron" />
 
 </div>
 
-i'm doing an MS in ux engineering in london right now, and before that i spent two years untangling tax data for work. like, a lot of messy spreadsheets, a lot of "wait, why doesn't this match?", and teaching myself sql because doing it by hand was driving me insane.
+i'm doing an msc in ux engineering in london right now, and before that i spent two years untangling tax data for work. like, a lot of messy spreadsheets, a lot of "wait, why doesn't this match?", and teaching myself sql because doing it by hand was driving me insane.
 
 i love art. i did oil painting in undergrad (psychology + fine arts, which is a weird combo but it's very me) and i still think like a painter first. i love bringing that into research and design. color, composition, what your eye goes to first, who you notice and who you completely miss.
 
@@ -18,14 +18,21 @@ i'm looking for a summer 2027 internship (june to august) in product data / quan
 
 ### stuff i'm working on
 
-**how people read "made with ai" labels** 🌊
-does a label change who you trust in a feed?
-this is a group ux research experiment i'm in the middle of right now. each author posts twice, once with the label and once without, so we can see if the label itself is doing anything.
+**[would you trust your watch?](https://github.com/camm-jpg/apple-watch-health-data-trust)** ⌚
+
+people do not just use health data. they decide whether to trust it, share it, or turn it off. i read 124 reddit posts and comments about apple watch health data and grouped them into themes. one number lies, a whole week doesn't. people worried the watch is listening. and sharing was fine, as long as they choose who gets it. group msc project, my part was the reddit analysis and a python check on the themes. the method repeats after every os update or new feature, so themes can be compared over time instead of described once.
+
 **[e-commerce choice architecture](https://github.com/camm-jpg/ecommerce-choice-architecture)** 🐚
-how does choice change what people actually do?
-i looked at 1.7m e-commerce sessions in sql and split people by intent. turns out choice overload isn't universal. it mostly hits low-intent browsers. high-intent people just buy the thing anyway.
-so my takeaway was: don't give everyone less choice. design for intent.
-[go look at the dashboard repo →](https://github.com/camm-jpg/ecommerce-choice-architecture)
+
+most people window-shop and never buy, so why do some sessions turn into purchases and most do not? i looked at 1.76m e-commerce sessions in sql and split them into rule-based segments. 93.6% are short casual browsing. conversion is higher where people view more items, but the data is observational and intent was inferred from browsing, so that is a pattern to test, not proof that more choice helps. the repo has the segment maths, drop-off funnel, confidence intervals, a beginner python notebook, and the experiment i would run next.
+
+**how people read "made with ai" labels** 🌊
+
+does a label change who you trust in a feed? group ux research experiment in progress at my university. 2x2 within-subjects design, label present or absent crossed with brand or stranger author. each participant scrolls 8 posts, 2 per condition, counterbalanced so every picture appears in all four conditions across feeds. eye tracking records whether people look at the label before they act, and how long they dwell on it. a survey and diary study sit alongside the lab sessions. my part is the experimental design and data analysis. eye tracking is exploratory, and there are no findings yet.
+
+**appalachia, visual analytics** 🏔️
+
+in progress, individual msc project. 423 counties, distress and funding. no link yet, it goes up after submission in january.
 
 ---
 
@@ -33,22 +40,18 @@ so my takeaway was: don't give everyone less choice. design for intent.
 
 sql is my strongest (joins, ctes, window functions, all that) · python for analysis · tableau for dashboards · figma when i need to prototype · vega for data viz
 
-and on the research side: experimental design, a/b testing, surveys, regression, eye-tracking, interviews where i actually have to talk to humans lol
+and on the research side: experimental design, a/b testing, surveys, regression, eye-tracking, interviews
 
 ---
 
 ### how i think
 
-question a real person is facing → a method that can actually answer it → what i found → so what should we do about it?
+why does this matter to a real person → a method that can actually answer it → what i found → so what should we do about it, and how would it scale?
 
 i don't really like charts that just sit there looking pretty. if people are getting stuck in a checkout, a feed, or some annoying system, that's the part i want to chase.
 
 ---
 
-<div align="center">
-
-say hi: [linkedin](https://linkedin.com/in/cameronh2601) · cameron.hill@city.ac.uk
+cameron.hill@city.ac.uk · [linkedin](https://www.linkedin.com/in/cameronh2601/)
 
 🦈
-
-</div>
