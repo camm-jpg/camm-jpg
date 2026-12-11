@@ -1,78 +1,58 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:164e63&height=190&section=header&text=Cameron%20Hill&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Product%20Analytics%20%C2%B7%20Quant%20UX%20%C2%B7%20I%20notice%20who%20gets%20left%20out&descAlignY=58&descSize=16" width="100%" alt="Cameron Hill — Product Analytics, Quant UX" />
-
-MSc User Experience Engineering at City St George's, London.
-Previously a tax data analyst — 2 years of SQL/Python over messy, real-world records.
-Psychology + fine arts (oil painting) underneath both.
-
-**Looking for Summer 2027 internships (Jun–Aug): product data, quant UX research, player / consumer behaviour.**
+<img src="./assets/pixel-ocean.svg" width="100%" alt="pixel ocean at sunset, hi i'm cameron" />
 
 </div>
+
+hi, i'm cameron :)
+
+i'm doing an msc in ux engineering in london right now, and before that i spent two years untangling tax data for work. like, a lot of messy spreadsheets, a lot of "wait, why doesn't this match?", and teaching myself sql because doing it by hand was driving me insane.
+
+i love art. i did oil painting in undergrad (psychology + fine arts, which is a weird combo but it's very me) and i still think like a painter first. i love bringing that into research and design. color, composition, what your eye goes to first, who you notice and who you completely miss.
+
+i also love the ocean. and sharks. a lot. if there's a way to make data feel a little more alive and beachy and human, i'm probably going to try it.
+
+i'm usually thinking about where people get stuck. like, the moment someone can't figure out a system and just quietly gives up. i want to know why that happens, and who it happens to most.
+
+i'm looking for a summer 2027 internship (june to august) in product data / quant ux research / player or consumer behaviour. basically a lab for human behaviour, but make it a real job.
 
 ---
 
-### Featured work
+### stuff i'm working on
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**how people read "made with ai" labels** 🌊
+does a label change who you trust in a feed?
+this is a group ux research experiment i'm in the middle of right now. each author posts twice, once with the label and once without, so we can see if the label itself is doing anything. organisational accounts vs individual accounts, both unfamiliar, so it's not just "oh i know that brand."
+my part is the data analysis + experimental design side. no findings yet, we're still running it, i'll write it up properly when it's done.
 
-#### How people read "Made with AI" labels
-**Does a label change who you trust in a feed?**
+**[e-commerce choice architecture](https://github.com/camm-jpg/ecommerce-persona-dashboard)** 🐚
+how does choice change what people actually do?
+i looked at 1.7m e-commerce sessions in sql and split people by intent. turns out choice overload isn't universal. it mostly hits low-intent browsers. high-intent people just buy the thing anyway.
+so my takeaway was: don't give everyone less choice. design for intent.
+[go look at the dashboard repo →](https://github.com/camm-jpg/ecommerce-persona-dashboard)
 
-Group UX research experiment, in progress. We're testing AI labels within the same author — each author posts twice, once labelled and once not — across organisational vs individual accounts, both unfamiliar to participants.
+---
 
-My contribution: data analysis and experimental design.
+### things i actually use
 
-`UX research` `experimental design` `eye-tracking` `in progress`
+sql is my strongest (joins, ctes, window functions, all that) · python for analysis · tableau for dashboards · figma when i need to prototype · vega for data viz
 
-*Case study to follow once the study is complete — no findings claimed yet.*
+and on the research side: experimental design, a/b testing, surveys, regression, eye-tracking, interviews where i actually have to talk to humans lol
 
-</td>
-<td width="50%" valign="top">
+---
 
-#### [E-Commerce Choice Architecture](https://github.com/camm-jpg/ecommerce-persona-dashboard)
-**How does choice change what people actually do?**
+### how i think
 
-Analysed 1.7M e-commerce sessions in SQL, segmented by intent. Choice overload isn't universal — it hits low-intent users. High-intent users convert anyway.
+question a real person is facing → a method that can actually answer it → what i found → so what should we do about it?
 
-So the fix isn't "less choice for everyone." It's intent-aware design.
-
-`SQL` `Tableau` `product analytics` `choice architecture`
-
-[View the dashboard repo →](https://github.com/camm-jpg/ecommerce-persona-dashboard)
-
-</td>
-</tr>
-</table>
-
-### What I work with
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-164e63?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0f766e?style=for-the-badge&logo=sqlite&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-164e63?style=for-the-badge&logo=tableau&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-0f766e?style=for-the-badge&logo=figma&logoColor=white)
-![Vega](https://img.shields.io/badge/Vega-164e63?style=for-the-badge&logoColor=white)
-
-Experimental design · A/B testing · regression · survey design · data visualisation
-
-</div>
-
-### How I think about a project
-
-> Question a person actually faces → method that can answer it → finding → what someone should do next.
-
-Every piece here ends in a decision, not just a chart. If the data says someone is being left out — of a gallery, a checkout, a funding system — that's the finding I chase.
+i don't really like charts that just sit there looking pretty. if people are getting stuck in a checkout, a feed, or some annoying system, that's the part i want to chase.
 
 ---
 
 <div align="center">
 
-[LinkedIn](https://linkedin.com/in/cameronh2601) · cameron.hill@city.ac.uk
+say hi: [linkedin](https://linkedin.com/in/cameronh2601) · cameron.hill@city.ac.uk
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164e63,100:0f766e&height=80&section=footer" width="100%" alt="" />
+🦈
 
 </div>
